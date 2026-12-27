@@ -1,6 +1,6 @@
-# Earth-fault protection for a 220 kV line beside a nuclear plant
+# Atomic Hack India 2026 winner: 2nd place
 
-**2nd place, Atomic Hack India 2026** · ROSATOM × IIT Bombay, Mumbai · 4–6 December 2026
+**Earth-fault protection for a 220 kV line beside a nuclear plant** · ROSATOM × IIT Bombay, Mumbai · 4–6 December 2026
 
 When a power line touches the ground, the right breakers must open within a fraction of a second, and no others. Our team designed and simulated that protection for a grid that mixes nuclear, solar and pumped hydro power. The prize is a sponsored research trip to Moscow.
 
