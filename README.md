@@ -77,6 +77,15 @@ These screenshots are from the high-renewables case. Click one to see it full si
 
 ![Teleprotection logic with a 20 ms channel in each direction](images/model-teleprotection.png)
 
+## Model files
+
+Open these in REPEAT VISION to run the simulation yourself:
+
+- [normal_case.rpt](models/normal_case.rpt): normal operation
+- [high_renewable_case.rpt](models/high_renewable_case.rpt): solar at full output, hydro pumping
+
+Each runs once from start to finish, with all the faults built in. A note inside lists the fault times, graphs and settings.
+
 ## What we found
 
 - **Renewables weaken the signal.** With one hydro unit's earthed transformer disconnected, fault current fell by 4.6% at set A and 9.1% at set B.
@@ -93,4 +102,4 @@ These screenshots are from the high-renewables case. Click one to see it full si
 
 ## Credits
 
-The relay logic came from the organisers' ШЭ2607 016 model. The grid model, settings, tests and extra studies are our team's work.
+The relay logic came from the organisers' ШЭ2607 016 model, and it's included in the model files. The grid model, settings, tests and extra studies are our team's work.
