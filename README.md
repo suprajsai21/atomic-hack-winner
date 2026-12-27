@@ -4,6 +4,10 @@
 
 When a power line touches the ground, the right breakers must open within a fraction of a second, and no others. Our team designed and simulated that protection for a grid that mixes nuclear, solar and pumped hydro power. The prize is a sponsored research trip to Moscow.
 
+![Our full grid model in REPEAT VISION](images/model-overview.png)
+
+*Our full model in REPEAT VISION. The diagram below shows the same grid in simple form.*
+
 ![Five-substation 220 kV grid with the protected line between S1 and S2](images/grid.svg)
 
 **Team VALs**, three students from RMK Engineering College. I was team lead and technical lead.
@@ -48,6 +52,30 @@ There are four stages. Higher currents trip faster, and the 0.35 s steps give a 
 | IV | 204 A | 75 A | 1.15 s |
 
 Set B's settings are much lower because it's far from the nuclear plant's earthed transformer, so it sees far less fault current.
+
+## Inside the model
+
+These screenshots are from the high-renewables case. Click one to see it full size.
+
+**Nuclear plant at S1:** the 700 MW unit, its transformer and breaker A.
+
+![Nuclear plant, step-up transformer and breaker A](images/model-nuclear-plant.png)
+
+**Relay set A:** voltage transformers feed the relay, which sends the trip signal to breaker A.
+
+![Relay set A with its voltage transformers](images/model-relay-set-a.png)
+
+**Protected line and S2:** the line is split into parts so faults can be placed along it. Relay set B is on the left.
+
+![Protected line with fault points, relay set B and substation S2](images/model-protected-line.png)
+
+**Solar plant at S5:** a 150 MW inverter with its fault current limited to 1.5 times normal.
+
+![Solar inverter, current limiters and step-up transformer](images/model-solar-plant.png)
+
+**Teleprotection:** each end trips only if it sees the fault in front, receives the other end's signal, and the channel is healthy.
+
+![Teleprotection logic with a 20 ms channel in each direction](images/model-teleprotection.png)
 
 ## What we found
 
